@@ -1,0 +1,6 @@
+id,name,city,price_range,rating,amenities,contact
+1,Taj Mahal Palace,Mumbai,5-star,4.8,"WiFi, Pool, Spa",+912266665555
+2,The Oberoi,New Delhi,5-star,4.7,"WiFi, Gym, Spa",+911124561234
+3,ITC Grand Chola,Chennai,5-star,4.6,"WiFi, Pool, Restaurant",+914442345678
+4,The Lalit,Goa,4-star,4.2,"WiFi, Beach Access",+918322245678
+5,Ramada Plaza,Jaipur,4-star,4.1,"WiFi, Pool",+911412345678
